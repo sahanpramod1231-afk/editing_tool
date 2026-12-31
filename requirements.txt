@@ -1,0 +1,5 @@
+customtkinter
+Pillow>=10.1
+tkinterdnd2
+pytest
+pyinstaller
